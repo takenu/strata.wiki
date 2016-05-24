@@ -1,0 +1,5 @@
+The '''namespace strata::mesh''' contains functions and classes used in low level manipulations of the terrain. Its associated functionality provides everything necessary to construct the higher level terrain modification processes of tectonic forces, erosion and sedimentation.
+
+The namespace's contents are available through its [[Terrain]] interface. The Terrain generates stratigraphically layered base terrains, and defines procedures to add additional layers, deform layers, and adjust the polygon mesh approximation when it becomes too coarse or inefficient.
+
+To support the Terrain, the mesh namespace provides classes for meshes as well as the vertices that those meshes are composed of. These classes need to contain large datasets used to represent the Terrain, they need to possess methods to verify the validity of the data, and they need to implement functions that answer elementary topological questions of a local nature.
