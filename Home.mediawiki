@@ -1,0 +1,11 @@
+==The Strata wiki==
+
+This wiki aims to support Strata's development by documenting (random parts of) how the code base is (or was once) supposed to work. It does not aim to be complete, flawless or even reliable, but merely serves as a dump to store chunks of information in a somewhat organised way.
+
+Should Strata reach more advanced stages of development, then the primary aim of the Wiki shall become to describe the functional requirements of various pieces of core Strata functionality. Since the functionality is often quite involved, it should aid effective development to have clear responsibilities and characteristics defined for the core parts of it. This helps program more cleanly, without developing very similar functionality independent of each other at different stages of development, as the latter tends to lead to little added value but lots of added confusion as different functions perform near identical tasks.
+
+===What is Strata?===
+See [https://github.com/takenu/strata here] for the main Github page, but in a few words: Strata is a toy program to perform terrain generation in a way that tries to approximate a natural evolution of a landscape. For instance, it tries to use (simplified versions of) real processes wherever possible, and it tries to avoid artificial properties like a square grid or using fractals to generate relief.
+
+===How to write on this Wiki?===
+Don't write anything here unless it's about something you have developed, are developing or intend to develop for Strata. Otherwise: stick with the MediaWiki markup and use wikilinks where applicable, not where possible. Prefer descriptive text to unordered lists. Focus on code capabilities and functionality, not on potential applications.
