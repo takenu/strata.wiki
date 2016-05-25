@@ -6,7 +6,7 @@ A Strip does not have its own set of [[Vertex]] objects, instead, its vertices a
 Being a [[Mesh]], it needs various functions that answer elementary questions about local topology. These are the following:
 {|
 ! Name !! Function !! Usage ||-
-| computeSumOfPolygonNormals || Sum normals of polygons adjacent to a given [[RemoteVertex]]. || Used to aid in determining the normal of a [[Vertex]] that has [[Polygon]]s in distinct Mesh objects. ||-
-| findNearestNeighborInStrip || Find which of the neighbors of a given RemoteVertex is closest to a specified position. || Choose the most suitable neighbor when trying to find a path towards a certain destination. ||-
-| findRemoteVertexPolyNeighbor || Find a neighbor to a certain RemoteVertex. || Used to follow the [[Layer]]'s edge across [[Bundle]]s and Strips, or to encircle a certain Vertex.
+| computeSumOf PolygonNormals || Sum normals of polygons adjacent to a given [[RemoteVertex]]. || Used to aid in determining the normal of a [[Vertex]] that has [[Polygon]]s in distinct Mesh objects. ||-
+| findNearestNeighbor InStrip || Find which of the neighbors of a given RemoteVertex is closest to a specified position. || Choose the most suitable neighbor when trying to find a path towards a certain destination. ||-
+| findRemoteVertex PolyNeighbor || Find a neighbor to a certain RemoteVertex. || Used to follow the [[Layer]]'s edge across [[Bundle]]s and Strips, or to encircle a certain Vertex.
 |}
