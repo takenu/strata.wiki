@@ -1,0 +1,12 @@
+A '''Stitch''' is a special variation of the [[Strip]] class, which uses optional functionality built into the Strip class that is not necessary for typical Strip objects.
+
+Stitches are used to connect between different [[Layer]]s. For the above Layer (that is, the Layer that partially covers the other Layer at the location of the Stitch), the Stitch always connects to single [[Vertex]] objects, but since the Layer needs to be able to connect in a continuous manner to the underlying Layer the Stitch is also allowed to connect to a weighted average of two Vertex objects.
+
+The interpolation property of the Stitch brings unique challenges and advantages. The main difficulties are in Stitches crossing other Stitches (where the Terrain is likely to suffer from holes at the point where the Stitches cross) and in adjusting the Stitch when the vertices of the underlying Layer move. However, the advantage is that erosion and sedimentation can be implemented in a gradual manner, without the need to move vertices all over the place to ensure continuity.
+
+Another feature of the Stitch is that it connects Bundles of distinct Layers. Normal Strip objects do not have this property.
+
+===Tangential and transverse===
+There are two types of Stitches: tangential and transverse. A tangential Stitch is supposed to extend the [[Layer]] that it belongs to (the 'upper' Layer) in a smooth manner, and thus the normals of [[Polygon]]s contained in the Stitch should be approximately parallel to the normals of the adjacent [[Vertex|vertices]] of the upper Layer. A transverse Stitch is supposed to delimit the extent of a Layer, and therefore the normals of its polygons are perpendicular to the normals of the adjacent Polygons of the Layer.
+
+Additionally, tangential Stitches are supposed to extend the texture of the surface of the upper Layer, whereas transverse Stitches are cuts through the upper Layer and thus display the texture of the inside of the upper Layer.
