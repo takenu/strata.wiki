@@ -1,0 +1,12 @@
+The '''Strip''' is a class in [[Namespace mesh|strata::mesh]] that connects [[Bundle]] objects. It is derived from [[Mesh]].
+
+A Strip does not have its own set of [[Vertex]] objects, instead, its vertices are [[RemoteVertex]] objects that contain references to Vertex objects owned by adjacent Bundles. It does contain its own set of [[Polygon]]s, though, that describe how it forms a mesh connecting the remote vertices that it contains.
+
+===Topological functions===
+Being a [[Mesh]], it needs various functions that answer elementary questions about local topology. These are the following:
+{|
+! Name !! Function !! Usage ||-
+| computeSumOfPolygonNormals || Sum normals of polygons adjacent to a given [[RemoteVertex]]. || Used to aid in determining the normal of a [[Vertex]] that has [[Polygon]]s in distinct Mesh objects. ||-
+| findNearestNeighborInStrip || Find which of the neighbors of a given RemoteVertex is closest to a specified position. || Choose the most suitable neighbor when trying to find a path towards a certain destination. ||-
+| findRemoteVertexPolyNeighbor || Find a neighbor to a certain RemoteVertex. || Used to follow the [[Layer]]'s edge across [[Bundle]]s and Strips, or to encircle a certain Vertex.
+|}
