@@ -1,0 +1,5 @@
+The '''TopologicalMesh''' is a base class to the [[Mesh]] that implements all structural features required to describe a Mesh. To keep class complexity a bit manageable, all functions that actually alter the mesh are deferred to the Mesh class, whereas the Mesh class does not add any additional structure (but, in principle, only functions that change the Mesh).
+
+The functions of the TopologicalMesh are therefore all implemented such that they do not themselves change the structure of the mesh. However, some functions are intended to lookup topological features, and they may return non-const references to [[Vertex|vertices]] or [[Polygon|polygons]] that can subsequently be used to make changes to the Mesh.
+
+Besides lookup functions, the TopologicalMesh also implements functions to determine local or mesh-wide properties. It also provides various tests that detect various illegal mesh configurations.
