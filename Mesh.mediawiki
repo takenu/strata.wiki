@@ -1,0 +1,20 @@
+'''Mesh''' is the base class for [[Bundle]]s and [[Strip]]s. The Mesh inherits its topological nature from the [[TopologicalMesh]], and extends the latter by adding functions that change the structure and shape.
+
+The Mesh takes a VertexType as its template parameter. This VertexType is typically either [[Vertex]] or a derived class of Vertex such as [[StripVertex]], since it must implement basically every function and variable of the Vertex class for the Mesh to function.
+
+===Functions===
+
+The Mesh class supplies the following functions for basic and composite tasks:
+{|
+! Name !! Function !! Usage ||-
+! colspan="3" style="color: orange;" | '''''Basic functions''''' ||-
+| addVertex || Add a [[Vertex]] to the Mesh || Intended as component of functions that construct or transform meshes, useless on its own. ||-
+| addIfNewVertex || Add a Vertex to the Mesh || Redirects to addVertex if no Vertex already exists at the target location. ||-
+| addPolygon || Add a [[Polygon]] to the Mesh || Create a new Polygon using pre-exising Vertices, and adjust the arrays of the Mesh and the Vertices to include the new Polygon. ||-
+| addPolygon FromVertices || Add a Polygon to the Mesh || Create a Polygon by references to pre-existing Vertices. Redirects to addPolygon. ||-
+| addPolygon WithVertices || Add a Polygon to the Mesh || Add a Polygon from three Vertices, which are also added if they do not exist yet (using addIfNewVertex). ||-
+| deletePolygon || Delete a Polygon from the Mesh || Deletes a Polygon from the Mesh and from all Vertices that refer to it. Careless use may lead to invalid meshes, so function is private. ||-
+! colspan="3" | '''''Composite functions''''' ||-
+|}
+
+In addition, the Mesh contains functions that are only intended for specific uses, for example when splitting the Mesh or when making a copy of it. Such functions are typically not useful outside of their intended scope. In addition, it contains some helper functions that are made private, and that are only meaningful as part of a larger operation.
