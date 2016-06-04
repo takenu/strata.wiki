@@ -1,6 +1,6 @@
 '''Mesh''' is the base class for [[Bundle]]s and [[Strip]]s. The Mesh inherits its topological nature from the [[TopologicalMesh]], and extends the latter by adding functions that change the structure and shape.
 
-The Mesh takes a VertexType as its template parameter. This VertexType is typically either [[Vertex]] or a derived class of Vertex such as [[StripVertex]], since it must implement basically every function and variable of the Vertex class for the Mesh to function.
+The Mesh takes a VertexType as its template parameter. This VertexType is typically either [[Vertex]] or a derived class of Vertex such as [[RemoteVertex]], since it must implement basically every function and variable of the Vertex class for the Mesh to function.
 
 ===Functions===
 
