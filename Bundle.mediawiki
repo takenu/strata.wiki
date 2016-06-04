@@ -5,7 +5,6 @@ Unlike a Strip, a Bundle is the owner of the [[Vertex|vertices]] that it is comp
 ===Functions===
 
 The Bundle contains a few Bundle-specific functions that are not inherited from [[Mesh]]:
-The Mesh class supplies the following functions for basic and composite tasks:
 {|
 ! Name !! Function !! Usage ||-
 | createFlatLayer || Create a roughly square Bundle mesh || Used to generate a starting Mesh. ||-
