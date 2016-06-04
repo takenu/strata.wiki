@@ -1,0 +1,16 @@
+A '''Bundle''' is a [[Mesh]], whose shape is determined by a set of [[Polygon]]s that form a coherent surface. Multiple Bundles can be joined into a [[Layer]] through connective meshes called [[Strip]]s.
+
+Unlike a Strip, a Bundle is the owner of the [[Vertex|vertices]] that it is composed of. Also unlike a Strip, a Bundle has a very limited awareness regarding its surroundings. It contains a list of references to adjacent Strips that it will notify if there are topological changes in the Bundle. On the other hand, if the Bundle needs to get information about its surroundings, it will simply loop over all Strips in its list and ask each of them. Such functions normally take some of the Bundle's own Vertices as arguments, to indicate about which region the Bundle needs information.
+
+===Functions===
+
+The Bundle contains a few Bundle-specific functions that are not inherited from [[Mesh]]:
+The Mesh class supplies the following functions for basic and composite tasks:
+{|
+! Name !! Function !! Usage ||-
+| createFlatLayer || Create a roughly square Bundle mesh || Used to generate a starting Mesh. ||-
+| findNearestNeighborInBundle || colspan="2" | Find the neighbor to a given Vertex that is closest to a given point. ||-
+| findRemoteNeighborVertex || colspan="2" | Find a neighbor vertex to a given Vertex with respect to a given neighbor, even if the neighbor is not owned by the same Bundle. ||-
+| findAlongLayerEdge || colspan="2" | Starting from a vertex at the edge of a [[Layer]], find the neighbor that is also at the Layer's edge. ||-
+| findVertexAtLayerEdge || Find a Layer edge vertex || If Bundle not at Layer edge, returns the null vertex. ||-
+|}
