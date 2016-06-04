@@ -1,0 +1,11 @@
+The preprocessor-defined '''STRATA_VERTEX_MAX_LINKS''' determines the maximum length of the [[Vertex]]'s ''poly'' array. Therefore, the Vertex cannot be part of more than this number of [[Polygon]]s. It is defined right before the Vertex class in mesh/element.hpp.
+
+The value of STRATA_VERTEX_MAX_LINKS should be chosen such that it does not preclude normal mesh operations, while still being as small as possible. The reason for the existence of this parameter is that the number of vertices that the [[Terrain]] consists of can be huge, and therefore it is not an option to have a variable-length array (or even an indexed array for that matter). Instead, all references to polygons should be stored within the Vertex, and the size of the Vertex itself should be kept as small as possible.
+
+At the time of writing the Vertex size is as follows:
+*pos - 12 bytes (3x float)
+*index - 4 bytes (1x unsigned int)
+*thickness - 4 bytes (1x float)
+*poly - N*4 bytes (Nx unsigned int), with N=STRATA_VERTEX_MAX_LINKS
+
+A typical value for this variable should be 10. The lowest is 7 (below which a regular triangular mesh could not undergo any polygon splits or vertex merges since every vertex would be member of 6 polygons), but a bit of flexibility is desirable as it avoids having to do too many forced mesh manipulations in order to reduce the per-vertex polygon counts.
