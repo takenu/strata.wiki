@@ -1,5 +1,5 @@
 A '''Vertex''' is the struct for containing a position in 3D space. [[Mesh]]es are formed through [[Polygon]]s that consist of three Vertex objects each.
 
-Besides the defining 3D vector '''''pos''''', a Vertex contains a parameter '''''index''''' to identify itself inside the Mesh that it is a member of. It also contains a parameter '''''thickness''''' that has no meaning within [[strata::mesh]], but which can be used by external functionality to determine which fraction of the Layer exists at the point of the Vertex (with the remainder of the Layer therefore being removed).
+Besides the defining 3D vector '''''pos''''', a Vertex contains a parameter '''''index''''' to identify itself inside the Mesh that it is a member of. It also contains a parameter '''''thickness''''' that has no meaning within [[Namespace mesh|strata::mesh]], but which can be used by external functionality to determine which fraction of the Layer exists at the point of the Vertex (with the remainder of the Layer therefore being removed).
 
 The Vertex also contains a list of polygons that it is a part of. For reasons of computational efficiency, in particular regarding memory usage, the Vertex class is not permitted to dynamically allocate memory. Therefore its '''''poly''''' array has a size using the defined integer [[STRATA_VERTEX_MAX_LINKS]], which is known at compile time.
