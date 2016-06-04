@@ -1,0 +1,1 @@
+A '''Polygon''' is a component used to create [[Mesh]] objects. It consists of the surface spanned by three [[Vertex]] objects.
