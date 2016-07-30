@@ -1,0 +1,9 @@
+Strata's namespace '''strata::intf''' contains classes that each are an interface for a primary segment of Strata.
+
+These are the following:
+*'''ApplInterface''': The general application interface (in the sense of [[tiny-game-engine]]'s os::SDLApplication). Used exclusively for tying everything together, redirecting user feedback, and at startup and shutdown of Strata.
+*'''RenderInterface''': Allows registering and removal of renderable objects.
+*'''TerrainInterface''': Using the TerrainManager, provides an interface with the [[Terrain|mesh::Terrain]] object that manages all the meshes that constitute the terrain.
+*'''UIInterface''': Allow UI elements to be manipulated, and process user input.
+
+Nearly anything in Strata should in principle be considered as being part of one of those segments. In order to avoid a monolithic program structure, code that belongs to a segment should strictly use the interface to communicate with the other parts of Strata.
