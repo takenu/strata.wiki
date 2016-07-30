@@ -1,0 +1,1 @@
+The '''RGBTexture2D''' is a basic object used to hold a texture. It is part of the [[tiny-game-engine]] and is used to store textures for Strata mesh objects. As such, it applies to [[StaticMesh]] objects that are handled by the [[RenderManager]].
