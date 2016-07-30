@@ -1,0 +1,3 @@
+The namespace '''tiny::draw''' of the [[tiny-game-engine]] contains the engine's rendering classes.
+
+Parts of Strata that concern rendering therefore make use of objects implemented in tiny::draw, such as the [[StaticMesh]] and the [[RGBTexture2D]]. Also, the [[RenderManager]] renders Strata's objects by making use of tiny-game-engine's tiny::draw::WorldRenderer class.
