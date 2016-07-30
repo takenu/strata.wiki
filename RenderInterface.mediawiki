@@ -1,0 +1,3 @@
+The '''RenderInterface''' is Strata's interface to its [[RenderManager|renderer]], through which the world's content is rendered to screen. As one of Strata's main interfaces, it is defined in the [[Namespace intf|strata::intf]] namespace.
+
+The interface provides basic functionality intended to be accessible to everyone. All of its functionality is implemented by the [[RenderManager]] class that is derived from it, but any usage of the renderer related to the actual contents of the world is supposed to go through the interface.
