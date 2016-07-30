@@ -1,0 +1,3 @@
+The '''tiny game engine''' is the engine used by Strata to render the landscapes it generates. It has [http://github.com/BasFaggingerAuer/tiny-game-engine its own GitHub project].
+
+Historically, Strata was a simple terrain generation program developed to supply terrains to the game project [http://github.com/takenu/chathran Chathran]. Analogous to Strata, the tiny game engine is a spin-off of the original project, where the tiny game engine is no longer specifically created merely as a part of Chathran but as a standalone multi-purpose rendering engine.
