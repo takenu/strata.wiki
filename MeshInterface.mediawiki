@@ -1,0 +1,3 @@
+The '''MeshInterface''' is an interface class within [[Namespace mesh|strata::mesh]]. It provides basic functionality available to external parts of Strata (i.e. outside of strata::mesh) in order to allow such external parts to directly manage some aspects of [[Mesh|Meshes]].
+
+Through its derivation of the [[DrawableMesh]], the MeshInterface endows its descendants (in particular the [[Mesh]]) with rendering functionality.
