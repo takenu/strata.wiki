@@ -1,0 +1,16 @@
+The '''DrawableMesh''' defines a basic renderable object that enables the rendering of the [[Mesh]] class, via the [[MeshInterface]].
+
+As a renderable object, the DrawableMesh is characterised by three attributes:
+*A reference to the [[RenderInterface|renderer]] which manages all renderables of Strata
+*A reference to its proper [[StaticMesh|renderable mesh]]
+*A reference to the [[RGBTexture2D|texture]] to which its texture coordinates apply
+
+The renderer is defined at creation. The mesh object, its texture coordinates, and its texture are created at a later stage when Strata has generated a complete Mesh object. For these operations, the DrawableMesh provides the following functions:
+
+{|
+! Name !! Function !! Usage ||-
+| initMesh || Initialize the DrawableMesh. || Used to make the DrawableMesh into a renderable object. Requires an existing texture. ||-
+| convertToMesh || Create a [[StaticMesh|spatial object]] from the DrawableMesh. || Pure virtual, must be implemented by child class. ||-
+| resetTexture || Reset the texture. || If renderable mesh exists, re-set its texture. If mesh does not exist yet, set texture and call initMesh. ||-
+| resetMesh || Reset the mesh. || Delete and re-create the renderable object. In the future, should only update the existing object.
+|}
