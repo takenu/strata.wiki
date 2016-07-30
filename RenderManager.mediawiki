@@ -1,0 +1,3 @@
+The '''RenderManager''' is Strata's manager of all objects (typically [[Mesh]]es, but also UI elements) that need to have a graphical representation.
+
+The RenderManager's primary function is implementing all functionality provided through the [[RenderInterface]]. Furthermore, it encapsulates the low-level rendering functionality of the [[tiny-game-engine]], such that much of the interfacing with the engine is restricted to the RenderManager. It also takes care of the resource management of renderable objects.
